@@ -6,7 +6,7 @@ The first game is [CAVE](https://biagicalicchia.itch.io/cave). I think this is o
 
 I really like this [dialogue system](https://biagicalicchia.itch.io/words-weve-said-to-each-other) I made for prototype studio where you're clicking words to get more words. I originally made this as like an idea for a minimalist clicker game but I kind of like it as an interaction in service of a larger system where like you need to acquire letters to unlock more words to more deeply connect with NPCs? It might be really boring but I think that's ok a lot of conversations are. 
 
-Then finally this is a game I had no part in making but I'm like bewildered that there aren't more games like it? It's called Quinty and was developed by GameFreak before they made Pokemon. I love it as like a puzzly-combat system? I don't have any idea how it fits into this whole thing but like it's a game where you push people into the wall using floor tiles it feels very allegory of the cave coded.
+Then finally this is a game I had no part in making but I'm like bewildered that there aren't more games like it? It's called [Quinty](https://www.youtube.com/watch?v=9lZinQ9940M) and was developed by GameFreak before they made Pokemon. I love it as like a puzzly-combat system? I don't have any idea how it fits into this whole thing but like it's a game where you push people into the wall using floor tiles it feels very allegory of the cave coded.
 
 I think ultimately my goal with this is to make a game that Plato would be confused by but maybe understand and appreciate if I sat and played it with him. 
 
