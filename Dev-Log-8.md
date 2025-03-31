@@ -5,6 +5,7 @@ Biggest thing is sort of the outline for the spirits you're going to interact wi
 
 Spriti interactions:
 
-![Uploading clip2-ezgif.com-video-to-gif-converter.gif…]()
+
 
 ![clip1-ezgif com-optimize](https://github.com/user-attachments/assets/fd7bdb2c-c85e-43b5-b587-d8b12992e127)
+![clip2-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f315ffa8-77a2-404f-a3e6-a507105b5651)
