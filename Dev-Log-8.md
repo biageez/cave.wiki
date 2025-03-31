@@ -5,6 +5,7 @@ Biggest thing is sort of the outline for the spirits you're going to interact wi
 
 Spriti interactions:
 
+![IMG_0778](https://github.com/user-attachments/assets/6383be1b-e61e-4c00-9fe6-a707c776ef74)
 
 
 ![clip1-ezgif com-optimize](https://github.com/user-attachments/assets/fd7bdb2c-c85e-43b5-b587-d8b12992e127)
