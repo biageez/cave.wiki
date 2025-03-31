@@ -11,7 +11,7 @@ this is a pic from my notes but the idea is that there are lots of different kin
 
 <img width="472" alt="Screenshot 2025-03-31 at 5 56 54 PM" src="https://github.com/user-attachments/assets/12a9b43f-8212-4ebe-9809-5eba5cd0b409" />
 
-the words you click will be the words they use to form sentences and will start appearing more frequently - right now this is implemented in a sort of janky way but the spirit is there
+the words you click will be the words they use to form sentences and will start appearing more frequently - right now this is implemented in a sort of janky way but the spirit is there (no pun intended)
 
 ![clip1-ezgif com-optimize](https://github.com/user-attachments/assets/fd7bdb2c-c85e-43b5-b587-d8b12992e127)
 ![clip2-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f315ffa8-77a2-404f-a3e6-a507105b5651)
